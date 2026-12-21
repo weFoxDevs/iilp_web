@@ -145,7 +145,7 @@ export default function GovernanceTierPage() {
                   Directory
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-serif font-bold text-gray-900">
-                  {tierConfig.title} Members
+                  {tierConfig.title} {tierConfig.id === 'founding-authority' ? 'Member' : 'Members'}
                 </h3>
               </div>
               <p className="text-xs sm:text-sm text-gray-500">
